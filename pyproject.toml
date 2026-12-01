@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frvalid"
+version = "0.1.0"
+description = "Valider et formater les identifiants français : SIREN, SIRET, TVA, IBAN, NIR, code postal, téléphone."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["siren", "siret", "tva", "iban", "nir", "validation", "france"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Natural Language :: French",
+]
+
+[project.scripts]
+frvalid = "frvalid.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
