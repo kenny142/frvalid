@@ -15,7 +15,7 @@ Valider et formater les identifiants français, en Python, **sans aucune dépend
 ## Installation
 
 ```bash
-pip install git+https://github.com/<ton-compte>/frvalid
+pip install git+https://github.com/kenny142/frvalid
 ```
 
 ## Utilisation en Python
